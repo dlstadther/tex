@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 This repository builds a one-page LaTeX resume into a PDF. The build runs pdflatex inside a container, so the host
 does not need a TeX install.
