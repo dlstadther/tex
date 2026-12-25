@@ -18,7 +18,7 @@ Use one of: `feat`, `fix`, `docs`, `chore`, `refactor`, `test`, `ci`, `build`, `
 - If the branch name or the user's prompt has a Jira-style ticket (for example `ABC-123`), use it as the scope:
   `feat(abc-123): add login flow`.
 - For resume content changes that the user makes, use `resume`: `docs(resume): update summary`.
-- Otherwise, use a short noun for the area, for example `build`, `make`, `docker`, `style`, `ci`, or `claude`.
+- Otherwise, use a short noun for the area, for example `build`, `make`, `docker`, `style`, `ci`, or `agents`.
 
 ## Message
 
